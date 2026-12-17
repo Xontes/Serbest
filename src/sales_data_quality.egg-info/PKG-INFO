@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: sales-data-quality
+Version: 1.0.0
+Summary: Synthetic sales data analysis and PostgreSQL quality checks
+Requires-Python: >=3.10
+Requires-Dist: numpy>=1.26
+Requires-Dist: pandas>=2.1
+Requires-Dist: psycopg[binary]>=3.1
+Provides-Extra: dev
+Requires-Dist: pytest>=8.0; extra == "dev"
+Requires-Dist: ruff>=0.5; extra == "dev"
